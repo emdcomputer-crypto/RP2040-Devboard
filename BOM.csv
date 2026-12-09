@@ -1,5 +1,5 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
-"C1..C12 (0.1uF - CL05B104KO5NNNC / C1525)",55,JLCPCB,0.0031,0.1705,https://lcsc.com/product-detail/C1525.html
+"0.1uF Decoupling Capacitors (CL05B104KO5NNNC / C1525)",55,JLCPCB,0.0031,0.1705,https://lcsc.com/product-detail/C1525.html
 "C9,C12 (1uF - CL05A105KA5NQNC / C52923)",10,JLCPCB,0.0058,0.0580,https://lcsc.com/product-detail/C52923.html
 "C13,C14 (10uF - CL10A106KP8NNNC / C19702)",10,JLCPCB,0.0233,0.2330,https://lcsc.com/product-detail/C19702.html
 "C15,C16 (33pF - 0402CG330J500NT / C1562)",10,JLCPCB,0.0024,0.0240,https://lcsc.com/product-detail/C1562.html
@@ -14,4 +14,4 @@ Item,Qty,Supplier,Cost/item,Total Cost,link
 "U3 (W25Q16JVUXIQTR - W25Q16JVUXIQ / C2843335)",5,JLCPCB,1.5725,7.8625,https://lcsc.com/product-detail/C2843335.html
 "Y1 (12MHz - X322512MSB4SI / C9002)",5,JLCPCB,0.0954,0.4770,https://lcsc.com/product-detail/C9002.html
 Production and assembly of RP2040,1,JLCPCB,58.28,58.28,https://jlcpcb.com/
-Estimated total shipping and taxes,1,JLCPCB,54.45,54.45,https://jlcpcb.com/
+Estimated total shipping and customs,1,JLCPCB,54.45,54.45,https://jlcpcb.com/
