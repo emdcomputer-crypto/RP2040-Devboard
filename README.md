@@ -23,15 +23,34 @@ i started by following the guide and building the schematic in KiCad. There was 
 
 The PCB was the hardest part for me because there wasnt much space and the traces kept getting in the way of each other. I moved things around a lot and added vias to get the connections onto both layers. After routing I worked through the DRC errors one by one, cleaned up the silkscreen and exported the files for JLCPCB.
 
-## Bill of materials
+## Bill of Materials (BOM)
 
-The full parts list is in the picture above but you don't need to copy it as i placed all of them in the BOM file for jlcpcb. My JLCPCB estimate was:
 
-| Item | Cost |
-| --- | ---: |
-| Production and assembly | $58.28 |
-| Estimated shipping and tax | $55.89 |
-| Total | $114.17 |
+| Item | Qty | Supplier | Cost/item | Total Cost | Link |
+| --- | ---: | --- | ---: | ---: | --- |
+| 0.1uF Decoupling Capacitors (`CL05B104KO5NNNC` / `C1525`) | 55 | JLCPCB | $0.0031 | $0.1705 | https://lcsc.com/product-detail/C1525.html |
+| C9,C12 (`1uF` - `CL05A105KA5NQNC` / `C52923`) | 10 | JLCPCB | $0.0058 | $0.0580 | https://lcsc.com/product-detail/C52923.html |
+| C13,C14 (`10uF` - `CL10A106KP8NNNC` / `C19702`) | 10 | JLCPCB | $0.0233 | $0.2330 | https://lcsc.com/product-detail/C19702.html |
+| C15,C16 (`33pF` - `0402CG330J500NT` / `C1562`) | 10 | JLCPCB | $0.0024 | $0.0240 | https://lcsc.com/product-detail/C1562.html |
+| J1 (`USB_C_Receptacle` - `TYPE-C-31-M-12` / `C165948`) | 5 | JLCPCB | $0.1869 | $0.9345 | https://lcsc.com/product-detail/C165948.html |
+| R1,R2 (`5.1K` - `0402WGF5101TCE` / `C25905`) | 10 | JLCPCB | $0.0023 | $0.0230 | https://lcsc.com/product-detail/C25905.html |
+| R3,R4 (`27` - `0402WGF270JTCE` / `C25100`) | 22 | JLCPCB | $0.0012 | $0.0264 | https://lcsc.com/product-detail/C25100.html |
+| R5,R6 (`1K` - `0402WGF1001TCE` / `C11702`) | 10 | JLCPCB | $0.0013 | $0.0130 | https://lcsc.com/product-detail/C11702.html |
+| R7 (`10K` - `0402WGF1002TCE` / `C25744`) | 5 | JLCPCB | $0.0028 | $0.0140 | https://lcsc.com/product-detail/C25744.html |
+| SW1 (`SW_Push` - `TS-1088-AR02016` / `C720477`) | 5 | JLCPCB | $0.0516 | $0.2580 | https://lcsc.com/product-detail/C720477.html |
+| U1 (`MCP1700x-330xxTT` - `MCP1700T-3302E/TT` / `C39051`) | 5 | JLCPCB | $0.4386 | $2.1930 | https://lcsc.com/product-detail/C39051.html |
+| U2 (`RP2040` / `C2040`) | 5 | JLCPCB | $1.0865 | $5.4325 | https://lcsc.com/product-detail/C2040.html |
+| U3 (`W25Q16JVUXIQTR` - `W25Q16JVUXIQ` / `C2843335`) | 5 | JLCPCB | $1.5725 | $7.8625 | https://lcsc.com/product-detail/C2843335.html |
+| Y1 (`12MHz` - `X322512MSB4SI` / `C9002`) | 5 | JLCPCB | $0.0954 | $0.4770 | https://lcsc.com/product-detail/C9002.html |
+| Production and assembly of RP2040 (PCB fab & SMT fees, excl. parts above) | 1 | JLCPCB | $40.5606 | $40.5606 | https://jlcpcb.com/ |
+| Shipping estimate | 1 | JLCPCB | $23.27 | $23.27 | https://jlcpcb.com/ |
+| Customs duties & taxes | 1 | JLCPCB | $31.18 | $31.18 | https://jlcpcb.com/ |
+| **Grand Total** | | | | **$112.73** | |
+
+* **Components subtotal:** `$17.7194` (`~$17.72`)
+* **JLCPCB merchandise total (parts + assembly):** `$58.28` (`$17.7194 + $40.5606`)
+* **Shipping & taxes:** `$54.45` (`$23.27 + $31.18`)
+* **Grand Total:** **`$112.73`**
 
 
 ## Project files
