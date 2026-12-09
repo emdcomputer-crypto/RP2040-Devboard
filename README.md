@@ -4,6 +4,8 @@ This is my custom RP2040 devboard for Hack Club Half Life week 5. I followed the
 
 <img width="1916" height="929" alt="1" src="https://github.com/user-attachments/assets/b21a2a65-0c6e-4e79-b7ff-fa998fd5c0fd" />
 
+<img width="829" height="848" alt="image" src="https://github.com/user-attachments/assets/3d9f400b-0d75-4ffa-8948-e1fd84c300e9" />
+
 
 <img width="1205" height="856" alt="11" src="https://github.com/user-attachments/assets/b4fd1351-585d-419d-bcc5-202c9e839537" />
 
