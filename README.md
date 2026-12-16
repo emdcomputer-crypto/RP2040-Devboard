@@ -52,6 +52,8 @@ The PCB was the hardest part for me because there wasnt much space and the trace
 * **Shipping & taxes:** `$54.45` (`$23.27 + $31.18`)
 * **Grand Total:** **`$112.73`**
 
+I DID NOT INCLUDE THE LED COST OR IN THE PRODUCTION FILES BECAUSE ITS A THT COMPONENTS WICH YOU CAN ADD AFTER PRODUCTION AND ALSO BECAUSE IT'S AN OPTIONAL. 
+Ps. Don't worry i didn't forgot about a resistor to avoid burning the led (WICH IS ALSO THT SO NOT INCLUDED IN THE COST OR PRODUCTION COST SO TO BE ADDED AFTER PRODUCTION IF YOU WANT) (I reccomend 220 ohms)
 
 ## Project files
 
